@@ -1,0 +1,62 @@
+{
+    "comuna": "Cochamó",
+    "estaciones": [
+        {
+            "id": 2275,
+            "marca": 128,
+            "direccion": "Ruta V-69 camino internacional, Cochamo, Puelo",
+            "latitud": "-41.65991918765013",
+            "longitud": "-72.2823272815899",
+            "region": "De los Lagos",
+            "comuna": "Cochamó",
+            "en_mantenimiento_bandera": 0,
+            "electrolinera_bandera": 0,
+            "gasolinera_bandera": 1,
+            "imagen": "/storage/logo/1797521451_GSP_Combustibles.jpg",
+            "logo": "https://todobencina.cl/images/logo_gsp_combustibles.jpg",
+            "likes": 0,
+            "dislikes": 0,
+            "usuario_favorito": null,
+            "usuario_likes": null,
+            "horario": null,
+            "combustibles": [
+                {
+                    "id": 1,
+                    "nombre_corto": "93",
+                    "nombre_largo": "Gasolina 93",
+                    "suministra": 1,
+                    "estacion_id": 2275,
+                    "precio": "1886.000",
+                    "unidad_cobro": "$/L",
+                    "actualizado": "hace 1 día",
+                    "precio_fecha": "2026-12-23 23:38:25",
+                    "updated_at": "2026-12-23 23:38:25",
+                    "clase": "Gasolina",
+                    "tipo_atencion": 2,
+                    "tipo_atencion_nombre": "AutoServicio",
+                    "orden": 12
+                },
+                {
+                    "id": 3,
+                    "nombre_corto": "DI",
+                    "nombre_largo": "Petroleo Diesel",
+                    "suministra": 1,
+                    "estacion_id": 2275,
+                    "precio": "1785.000",
+                    "unidad_cobro": "$/L",
+                    "actualizado": "hace 1 día",
+                    "precio_fecha": "2026-12-23 23:38:25",
+                    "updated_at": "2026-12-23 23:38:25",
+                    "clase": "Gas",
+                    "tipo_atencion": 2,
+                    "tipo_atencion_nombre": "AutoServicio",
+                    "orden": 9
+                }
+            ],
+            "atenciones": [],
+            "servicios": [],
+            "control_calidad": [],
+            "nombre_bencinera": "GSP Combustibles"
+        }
+    ]
+}

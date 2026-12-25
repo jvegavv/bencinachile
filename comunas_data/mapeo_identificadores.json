@@ -444,6 +444,14 @@
         },
         {
             "id": 46,
+            "nombre": "Cochamó",
+            "nombre_pagina": "cochamo.html",
+            "nombre_json": "cochamo.json",
+            "latitud": "-41.65991918765013",
+            "longitud": "-72.2823272815899"
+        },
+        {
+            "id": 47,
             "nombre": "Cochrane",
             "nombre_pagina": "cochrane.html",
             "nombre_json": "cochrane.json",
@@ -451,7 +459,7 @@
             "longitud": "-72.57770597934723"
         },
         {
-            "id": 47,
+            "id": 48,
             "nombre": "Codegua",
             "nombre_pagina": "codegua.html",
             "nombre_json": "codegua.json",
@@ -459,7 +467,7 @@
             "longitud": "-70.660648"
         },
         {
-            "id": 48,
+            "id": 49,
             "nombre": "Coelemu",
             "nombre_pagina": "coelemu.html",
             "nombre_json": "coelemu.json",
@@ -467,7 +475,7 @@
             "longitud": "-72.70568536837858"
         },
         {
-            "id": 49,
+            "id": 50,
             "nombre": "Coihaique",
             "nombre_pagina": "coihaique.html",
             "nombre_json": "coihaique.json",
@@ -475,7 +483,7 @@
             "longitud": "-72.06968486309052"
         },
         {
-            "id": 50,
+            "id": 51,
             "nombre": "Coihueco",
             "nombre_pagina": "coihueco.html",
             "nombre_json": "coihueco.json",
@@ -483,7 +491,7 @@
             "longitud": "-71.84051156044006"
         },
         {
-            "id": 51,
+            "id": 52,
             "nombre": "Coinco",
             "nombre_pagina": "coinco.html",
             "nombre_json": "coinco.json",
@@ -491,7 +499,7 @@
             "longitud": "-70.949457"
         },
         {
-            "id": 52,
+            "id": 53,
             "nombre": "Colbún",
             "nombre_pagina": "colbun.html",
             "nombre_json": "colbun.json",
@@ -499,7 +507,7 @@
             "longitud": "-71.4074581861496"
         },
         {
-            "id": 53,
+            "id": 54,
             "nombre": "Colina",
             "nombre_pagina": "colina.html",
             "nombre_json": "colina.json",
@@ -507,7 +515,7 @@
             "longitud": "-70.67340195178986"
         },
         {
-            "id": 54,
+            "id": 55,
             "nombre": "Collipulli",
             "nombre_pagina": "collipulli.html",
             "nombre_json": "collipulli.json",
@@ -515,7 +523,7 @@
             "longitud": "-72.43335485458374"
         },
         {
-            "id": 55,
+            "id": 56,
             "nombre": "Coltauco",
             "nombre_pagina": "coltauco.html",
             "nombre_json": "coltauco.json",
@@ -523,7 +531,7 @@
             "longitud": "-71.08430027961731"
         },
         {
-            "id": 56,
+            "id": 57,
             "nombre": "Combarbalá",
             "nombre_pagina": "combarbala.html",
             "nombre_json": "combarbala.json",
@@ -531,7 +539,7 @@
             "longitud": "-71.00619167089462"
         },
         {
-            "id": 57,
+            "id": 58,
             "nombre": "Concepción",
             "nombre_pagina": "concepcion.html",
             "nombre_json": "concepcion.json",
@@ -539,7 +547,7 @@
             "longitud": "-73.0470358"
         },
         {
-            "id": 58,
+            "id": 59,
             "nombre": "Conchalí",
             "nombre_pagina": "conchali.html",
             "nombre_json": "conchali.json",
@@ -547,7 +555,7 @@
             "longitud": "-70.65959930419922"
         },
         {
-            "id": 59,
+            "id": 60,
             "nombre": "Concón",
             "nombre_pagina": "concon.html",
             "nombre_json": "concon.json",
@@ -555,7 +563,7 @@
             "longitud": "-71.50862574577332"
         },
         {
-            "id": 60,
+            "id": 61,
             "nombre": "Constitución",
             "nombre_pagina": "constitucion.html",
             "nombre_json": "constitucion.json",
@@ -563,7 +571,7 @@
             "longitud": "-72.41956293582916"
         },
         {
-            "id": 61,
+            "id": 62,
             "nombre": "Contulmo",
             "nombre_pagina": "contulmo.html",
             "nombre_json": "contulmo.json",
@@ -571,7 +579,7 @@
             "longitud": "-73.22310447692871"
         },
         {
-            "id": 62,
+            "id": 63,
             "nombre": "Copiapó",
             "nombre_pagina": "copiapo.html",
             "nombre_json": "copiapo.json",
@@ -579,7 +587,7 @@
             "longitud": "-70.305816"
         },
         {
-            "id": 63,
+            "id": 64,
             "nombre": "Coquimbo",
             "nombre_pagina": "coquimbo.html",
             "nombre_json": "coquimbo.json",
@@ -587,7 +595,7 @@
             "longitud": "-71.34149259999998"
         },
         {
-            "id": 64,
+            "id": 65,
             "nombre": "Coronel",
             "nombre_pagina": "coronel.html",
             "nombre_json": "coronel.json",
@@ -595,7 +603,7 @@
             "longitud": "-73.1568766"
         },
         {
-            "id": 65,
+            "id": 66,
             "nombre": "Corral",
             "nombre_pagina": "corral.html",
             "nombre_json": "corral.json",
@@ -603,7 +611,7 @@
             "longitud": "-73.434639"
         },
         {
-            "id": 66,
+            "id": 67,
             "nombre": "Cunco",
             "nombre_pagina": "cunco.html",
             "nombre_json": "cunco.json",
@@ -611,7 +619,7 @@
             "longitud": "-72.03277230262756"
         },
         {
-            "id": 67,
+            "id": 68,
             "nombre": "Curacautín",
             "nombre_pagina": "curacautin.html",
             "nombre_json": "curacautin.json",
@@ -619,7 +627,7 @@
             "longitud": "-71.89037919044495"
         },
         {
-            "id": 68,
+            "id": 69,
             "nombre": "Curacaví",
             "nombre_pagina": "curacavi.html",
             "nombre_json": "curacavi.json",
@@ -627,7 +635,7 @@
             "longitud": "-71.17774844169617"
         },
         {
-            "id": 69,
+            "id": 70,
             "nombre": "Curanilahue",
             "nombre_pagina": "curanilahue.html",
             "nombre_json": "curanilahue.json",
@@ -635,7 +643,7 @@
             "longitud": "-73.34154546260834"
         },
         {
-            "id": 70,
+            "id": 71,
             "nombre": "Curarrehue",
             "nombre_pagina": "curarrehue.html",
             "nombre_json": "curarrehue.json",
@@ -643,7 +651,7 @@
             "longitud": "-71.58996641635895"
         },
         {
-            "id": 71,
+            "id": 72,
             "nombre": "Curepto",
             "nombre_pagina": "curepto.html",
             "nombre_json": "curepto.json",
@@ -651,7 +659,7 @@
             "longitud": "-71.98461"
         },
         {
-            "id": 72,
+            "id": 73,
             "nombre": "Curicó",
             "nombre_pagina": "curico.html",
             "nombre_json": "curico.json",
@@ -659,7 +667,7 @@
             "longitud": "-71.24718624243314"
         },
         {
-            "id": 73,
+            "id": 74,
             "nombre": "Dalcahue",
             "nombre_pagina": "dalcahue.html",
             "nombre_json": "dalcahue.json",
@@ -667,7 +675,7 @@
             "longitud": "-73.65477651357651"
         },
         {
-            "id": 74,
+            "id": 75,
             "nombre": "Diego de Almagro",
             "nombre_pagina": "diego-de-almagro.html",
             "nombre_json": "diego-de-almagro.json",
@@ -675,7 +683,7 @@
             "longitud": "-70.03868401050568"
         },
         {
-            "id": 75,
+            "id": 76,
             "nombre": "Doñihue",
             "nombre_pagina": "donihue.html",
             "nombre_json": "donihue.json",
@@ -683,7 +691,7 @@
             "longitud": "-70.96545696258545"
         },
         {
-            "id": 76,
+            "id": 77,
             "nombre": "El Bosque",
             "nombre_pagina": "el-bosque.html",
             "nombre_json": "el-bosque.json",
@@ -691,7 +699,7 @@
             "longitud": "-70.67621993453218"
         },
         {
-            "id": 77,
+            "id": 78,
             "nombre": "El Carmen",
             "nombre_pagina": "el-carmen.html",
             "nombre_json": "el-carmen.json",
@@ -699,7 +707,7 @@
             "longitud": "-72.03521357319626"
         },
         {
-            "id": 78,
+            "id": 79,
             "nombre": "El Monte",
             "nombre_pagina": "el-monte.html",
             "nombre_json": "el-monte.json",
@@ -707,7 +715,7 @@
             "longitud": "-70.97953488102594"
         },
         {
-            "id": 79,
+            "id": 80,
             "nombre": "El Quisco",
             "nombre_pagina": "el-quisco.html",
             "nombre_json": "el-quisco.json",
@@ -715,7 +723,7 @@
             "longitud": "-71.695223"
         },
         {
-            "id": 80,
+            "id": 81,
             "nombre": "Empedrado",
             "nombre_pagina": "empedrado.html",
             "nombre_json": "empedrado.json",
@@ -723,7 +731,7 @@
             "longitud": "-72.281425"
         },
         {
-            "id": 81,
+            "id": 82,
             "nombre": "Estación Central",
             "nombre_pagina": "estacion-central.html",
             "nombre_json": "estacion-central.json",
@@ -731,7 +739,7 @@
             "longitud": "-70.69831430912018"
         },
         {
-            "id": 82,
+            "id": 83,
             "nombre": "Florida",
             "nombre_pagina": "florida.html",
             "nombre_json": "florida.json",
@@ -739,7 +747,7 @@
             "longitud": "-72.65927731990814"
         },
         {
-            "id": 83,
+            "id": 84,
             "nombre": "Freire",
             "nombre_pagina": "freire.html",
             "nombre_json": "freire.json",
@@ -747,7 +755,7 @@
             "longitud": "-72.62629687786102"
         },
         {
-            "id": 84,
+            "id": 85,
             "nombre": "Fresia",
             "nombre_pagina": "fresia.html",
             "nombre_json": "fresia.json",
@@ -755,7 +763,7 @@
             "longitud": "-73.42227458953857"
         },
         {
-            "id": 85,
+            "id": 86,
             "nombre": "Frutillar",
             "nombre_pagina": "frutillar.html",
             "nombre_json": "frutillar.json",
@@ -763,7 +771,7 @@
             "longitud": "-73.04820835590362"
         },
         {
-            "id": 86,
+            "id": 87,
             "nombre": "Futaleufú",
             "nombre_pagina": "futaleufu.html",
             "nombre_json": "futaleufu.json",
@@ -771,7 +779,7 @@
             "longitud": "-71.86669999999998"
         },
         {
-            "id": 87,
+            "id": 88,
             "nombre": "Futrono",
             "nombre_pagina": "futrono.html",
             "nombre_json": "futrono.json",
@@ -779,7 +787,7 @@
             "longitud": "-72.38236874341965"
         },
         {
-            "id": 88,
+            "id": 89,
             "nombre": "Galvarino",
             "nombre_pagina": "galvarino.html",
             "nombre_json": "galvarino.json",
@@ -787,7 +795,7 @@
             "longitud": "-72.78069019317627"
         },
         {
-            "id": 89,
+            "id": 90,
             "nombre": "Gorbea",
             "nombre_pagina": "gorbea.html",
             "nombre_json": "gorbea.json",
@@ -795,7 +803,7 @@
             "longitud": "-72.67242014408112"
         },
         {
-            "id": 90,
+            "id": 91,
             "nombre": "Graneros",
             "nombre_pagina": "graneros.html",
             "nombre_json": "graneros.json",
@@ -803,7 +811,7 @@
             "longitud": "-70.70300817489624"
         },
         {
-            "id": 91,
+            "id": 92,
             "nombre": "Hijuelas",
             "nombre_pagina": "hijuelas.html",
             "nombre_json": "hijuelas.json",
@@ -811,7 +819,7 @@
             "longitud": "-71.13040208816528"
         },
         {
-            "id": 92,
+            "id": 93,
             "nombre": "Hualaihué",
             "nombre_pagina": "hualaihue.html",
             "nombre_json": "hualaihue.json",
@@ -819,7 +827,7 @@
             "longitud": "-72.47951567173004"
         },
         {
-            "id": 93,
+            "id": 94,
             "nombre": "Hualañé",
             "nombre_pagina": "hualane.html",
             "nombre_json": "hualane.json",
@@ -827,7 +835,7 @@
             "longitud": "-71.80453000488731"
         },
         {
-            "id": 94,
+            "id": 95,
             "nombre": "Hualpén",
             "nombre_pagina": "hualpen.html",
             "nombre_json": "hualpen.json",
@@ -835,7 +843,7 @@
             "longitud": "-73.08653175830841"
         },
         {
-            "id": 95,
+            "id": 96,
             "nombre": "Hualqui",
             "nombre_pagina": "hualqui.html",
             "nombre_json": "hualqui.json",
@@ -843,7 +851,7 @@
             "longitud": "-72.92704827267761"
         },
         {
-            "id": 96,
+            "id": 97,
             "nombre": "Huasco",
             "nombre_pagina": "huasco.html",
             "nombre_json": "huasco.json",
@@ -851,7 +859,7 @@
             "longitud": "-71.21875"
         },
         {
-            "id": 97,
+            "id": 98,
             "nombre": "Huechuraba",
             "nombre_pagina": "huechuraba.html",
             "nombre_json": "huechuraba.json",
@@ -859,7 +867,7 @@
             "longitud": "-70.6407380104065"
         },
         {
-            "id": 98,
+            "id": 99,
             "nombre": "Illapel",
             "nombre_pagina": "illapel.html",
             "nombre_json": "illapel.json",
@@ -867,7 +875,7 @@
             "longitud": "-71.17716"
         },
         {
-            "id": 99,
+            "id": 100,
             "nombre": "Independencia",
             "nombre_pagina": "independencia.html",
             "nombre_json": "independencia.json",
@@ -875,7 +883,7 @@
             "longitud": "-70.65890192985535"
         },
         {
-            "id": 100,
+            "id": 101,
             "nombre": "Iquique",
             "nombre_pagina": "iquique.html",
             "nombre_json": "iquique.json",
@@ -883,7 +891,7 @@
             "longitud": "-70.14856606721878"
         },
         {
-            "id": 101,
+            "id": 102,
             "nombre": "Isla de Maipo",
             "nombre_pagina": "isla-de-maipo.html",
             "nombre_json": "isla-de-maipo.json",
@@ -891,7 +899,7 @@
             "longitud": "-70.89718669652939"
         },
         {
-            "id": 102,
+            "id": 103,
             "nombre": "Isla de Pascua",
             "nombre_pagina": "isla-de-pascua.html",
             "nombre_json": "isla-de-pascua.json",
@@ -899,7 +907,7 @@
             "longitud": "-72.037353515625"
         },
         {
-            "id": 103,
+            "id": 104,
             "nombre": "La Cisterna",
             "nombre_pagina": "la-cisterna.html",
             "nombre_json": "la-cisterna.json",
@@ -907,20 +915,12 @@
             "longitud": "-70.66459894180298"
         },
         {
-            "id": 104,
+            "id": 105,
             "nombre": "La Cruz",
             "nombre_pagina": "la-cruz.html",
             "nombre_json": "la-cruz.json",
             "latitud": "-32.82554543658928",
             "longitud": "-71.2265807390213"
-        },
-        {
-            "id": 105,
-            "nombre": "La Estrella",
-            "nombre_pagina": "la-estrella.html",
-            "nombre_json": "la-estrella.json",
-            "latitud": "-34.206908903857375",
-            "longitud": "-71.65541768074036"
         },
         {
             "id": 106,
@@ -1487,8 +1487,8 @@
             "nombre": "Paillaco",
             "nombre_pagina": "paillaco.html",
             "nombre_json": "paillaco.json",
-            "latitud": "-40.06878600760862",
-            "longitud": "-72.8679746389389"
+            "latitud": "-40.07421081080107",
+            "longitud": "-72.8716010879968"
         },
         {
             "id": 177,
